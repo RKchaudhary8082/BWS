@@ -1,0 +1,179 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site1.master.cs" Inherits="BWS.Site1" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title>BWS</title>
+      <link href="css/bootstrap.min.css" rel="stylesheet" />
+
+    <script src="js/jquery.min.js"></script>
+  
+    <script src="js/bootstrap.min.js"></script>
+    <link rel="stylesheet" type="text/css" href="fms_styles.css" >
+     <link href="Ereq_Css/Css/bootstrap-multiselect.css" rel="stylesheet" />
+    <link href="css/jquery-ui1.css" rel="stylesheet" />
+    <script src="js/jquery.min1.js"></script>
+    <link href="css/style.css" rel="stylesheet" />
+      <script src="js_new/Multiselect.js"></script>
+    
+    <style type="text/css">
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: #f1f1f1;
+            min-width: 160px;
+            box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+            z-index: 1;
+        }
+
+            .dropdown-content a {
+                color: black;
+                padding: 12px 16px;
+                text-decoration: none;
+                display: block;
+            }
+
+                .dropdown-content a:hover {
+                    background-color: #ddd;
+                }
+
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+
+        .dropdown:hover .dropbtn {
+            background-color:;
+        }
+
+        .dropdown-menu>li>a:focus, .dropdown-menu>li>a:hover {
+    opacity: 0.6;
+    background-color: #265a88;
+    color: #fff;
+}
+
+        .dropdown a {
+            color: #fff;
+            font-size: 14px;
+            font-weight: bold;
+            padding: 15px;
+            letter-spacing: .2px;
+        }
+
+        .dropdown:hover ul {
+            display: block;
+            /* background: #18329f; */
+            background: #fff;
+        }
+
+        .bg-light {
+            width: 100%;
+            background: #265a88 !important;
+            padding: 0;
+        }
+
+
+        .navbar-light .navbar-nav .active > .nav-link, .navbar-light .navbar-nav .nav-link.active, .navbar-light .navbar-nav .nav-link.show, .navbar-light .navbar-nav .show > .nav-link {
+            color: rgb(195 232 248);
+        }
+
+        .navbar-toggler {
+            display: none;
+        }
+
+        .navbar-nav {
+            float: left;
+            margin: 0;
+            margin-top: 15px;
+        }
+
+        .sm-but {
+            padding: 3px 8px;
+        }
+
+           
+    </style>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server" enctype="multipart/form-data">
+         <header>
+            <div class="main-head">
+                <div class="container-fluid">
+                    <div class="row">
+                        <div class="col-md-3">
+                            <div class="logo">
+                                <img src="../images/logo.png" />
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="app-name">
+                                <h3>BWS</h3>
+                            </div>
+                        </div>
+                         <div class="col-md-3" style="color: white">
+                            <div class="app-name">
+                                <span style="margin-left: 263px;">Welcome:</span>
+                                <h5 style="float:right;    margin-right: 90px !important;margin-top: 0px !important;">
+                                        <asp:Label ID="lblLoggedInUserName" runat="server" Text="Ravi"></asp:Label></h5>
+                            </div>
+                        </div>
+                       
+                    </div>
+                </div>
+            </div>
+        </header>
+        <section class="nav">
+             <nav class="navbar navbar-expand-lg navbar-light bg-light">
+                 <a class="navbar-brand" href="#"></a>
+                  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                  <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                      <ul class="navbar-nav mr-auto">
+                           <li id="lihr" runat="server" class="dropdown">
+                            <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Bill entry and Process <span class="caret"></span></a>
+                            <ul class="dropdown-menu">
+
+                                <li><a href="Bill_Entry_With_PO.aspx">Bill With PO</a></li>
+                                <li><a href="Bill_Entry_Without_PO.aspx">Bill Without PO</a></li>
+                                 
+                                
+                            </ul>
+                        </li>
+                      </ul>
+
+
+                  </div>
+
+
+
+
+                 </nav>
+
+
+
+            <div class="form-section">
+                
+                <div class="container">
+
+                    <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                    </asp:ContentPlaceHolder>
+                </div>
+            </div>
+        
+
+
+
+        
+    </form>
+</body>
+</html>
